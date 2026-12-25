@@ -1,0 +1,553 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- PRIMARY SEO -->
+    <title>QUBITRA — Beyond Imagination | Creative Developer</title>
+
+    <meta name="description"
+        content="Explore QUBITRA, the creative technology portfolio of Rushit. Discover AI experiments, interactive digital experiences, computer vision projects and innovative software.">
+
+    <meta name="author" content="Rushit">
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow">
+    <meta name="theme-color" content="#05070d">
+    <meta name="color-scheme" content="dark">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+
+    <!-- OPEN GRAPH: WHATSAPP, FACEBOOK, LINKEDIN -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="QUBITRA">
+    <meta property="og:title" content="QUBITRA — Beyond Imagination">
+    <meta property="og:description"
+        content="Explore creative technology, AI experiments, interactive experiences and innovative digital projects.">
+    <meta property="og:locale" content="en_IN">
+
+    <!-- TWITTER / X SOCIAL PREVIEW -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="QUBITRA — Beyond Imagination">
+    <meta name="twitter:description"
+        content="A creative technology portfolio featuring AI experiments, interactive experiences and innovative digital projects.">
+
+    <!-- PERFORMANCE: CONNECTION OPTIMIZATION -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+    <link rel="dns-prefetch" href="https://fonts.gstatic.com">
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+
+    <!-- GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- STYLESHEETS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="project-showcase.css">
+    <link rel="stylesheet" href="final-polish.css">
+
+    <style>
+        /* THREE.JS HERO ENVIRONMENT */
+
+        .hero-visual {
+            position: relative;
+            isolation: isolate;
+        }
+
+        .three-stage {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+            overflow: hidden;
+        }
+
+        .three-stage canvas {
+            display: block;
+            width: 100%;
+            height: 100%;
+        }
+
+        .hero-visual .orb-container,
+        .hero-visual .orbit {
+            display: none;
+        }
+
+        .hero-visual .floating-card,
+        .hero-visual .visual-label {
+            z-index: 5;
+        }
+
+        @media (max-width: 700px) {
+            .three-stage {
+                inset: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- BACKGROUND -->
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+
+        <a href="#home" class="logo brand-logo" aria-label="QUBITRA home">
+            <span class="brand-logo__mark" aria-hidden="true">
+                <svg viewBox="0 0 100 100" role="img">
+                    <defs>
+                        <linearGradient id="qubitraChrome" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#e5fbff"/>
+                            <stop offset="38%" stop-color="#58d7ff"/>
+                            <stop offset="72%" stop-color="#718bff"/>
+                            <stop offset="100%" stop-color="#c4a4ff"/>
+                        </linearGradient>
+                        <filter id="qubitraGlow">
+                            <feGaussianBlur stdDeviation="3" result="blur"/>
+                            <feMerge>
+                                <feMergeNode in="blur"/>
+                                <feMergeNode in="SourceGraphic"/>
+                            </feMerge>
+                        </filter>
+                    </defs>
+
+                    <circle class="brand-core-halo" cx="47" cy="46" r="34"/>
+                    <circle class="brand-q-ring" cx="47" cy="45" r="27"
+                        fill="none" stroke="url(#qubitraChrome)" stroke-width="8"
+                        stroke-linecap="round" filter="url(#qubitraGlow)"/>
+                    <path d="M64 64 L83 83" fill="none"
+                        stroke="url(#qubitraChrome)" stroke-width="9"
+                        stroke-linecap="round"/>
+                    <ellipse class="brand-orbit" cx="47" cy="45" rx="43" ry="16"
+                        fill="none" stroke="#55d9ff" stroke-width="1.7"
+                        opacity=".85" transform="rotate(-28 47 45)"/>
+                    <circle class="brand-orbit-dot" cx="83" cy="24" r="4"
+                        fill="#c4f6ff"/>
+                    <circle cx="47" cy="45" r="5" fill="#d9faff"
+                        filter="url(#qubitraGlow)"/>
+                </svg>
+            </span>
+
+            <span class="brand-logo__word">
+                <strong>QUBITRA</strong>
+                <small>BEYOND IMAGINATION</small>
+            </span>
+        </a>
+
+        <nav class="nav-links" aria-label="Main navigation">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+        </nav>
+
+        <a href="#contact" class="nav-contact">
+            Let's Talk <span>↗</span>
+        </a>
+
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <div class="availability">
+                    <span class="live-dot"></span>
+                    BUILDING SOMETHING DIFFERENT
+                </div>
+
+                <p class="hero-intro">HELLO, WORLD. I'M</p>
+
+                <h1>
+                    Rushit<span class="gradient-text">.</span>
+                </h1>
+
+                <h2>
+                    Creative Developer &
+                    <span>Future Innovator</span>
+                </h2>
+
+                <p class="hero-description">
+                    I transform creative ideas into meaningful
+                    digital experiences through technology,
+                    programming and artificial intelligence.
+                </p>
+
+                <div class="hero-actions">
+
+                    <a href="#projects" class="primary-btn">
+                        Explore My Work <span>↗</span>
+                    </a>
+
+                    <a href="#about" class="secondary-btn">
+                        Discover More
+                    </a>
+
+                </div>
+
+                <div class="hero-meta">
+                    <span>COMPUTER SCIENCE & DESIGN</span>
+                    <span>CREATIVITY × TECHNOLOGY</span>
+                </div>
+
+            </div>
+
+            <!-- THREE.JS 3D ENVIRONMENT -->
+            <div class="hero-visual">
+
+                <div class="three-stage" id="three-stage">
+                    <div id="three-loading"
+                        role="status"
+                        aria-live="polite"
+                        style="position:absolute;inset:0;display:grid;place-items:center;color:#38bdf8;font-size:11px;letter-spacing:3px;">
+                        INITIALIZING 3D ENVIRONMENT...
+                    </div>
+                </div>
+
+                <div class="floating-card card-top">
+                    <span class="card-icon">✦</span>
+                    <div>
+                        <strong>CREATIVE MIND</strong>
+                        <small>Ideas into reality</small>
+                    </div>
+                </div>
+
+                <div class="floating-card card-bottom">
+                    <span class="card-icon">⌘</span>
+                    <div>
+                        <strong>TECH INNOVATION</strong>
+                        <small>Building the future</small>
+                    </div>
+                </div>
+
+                <div class="visual-label">
+                    DIGITAL UNIVERSE / 001
+                </div>
+
+            </div>
+
+            <div class="scroll-indicator">
+                <span></span>
+                SCROLL TO EXPLORE
+            </div>
+
+        </section>
+
+        <!-- ABOUT -->
+        <section class="section about-section" id="about">
+
+            <div class="section-heading">
+                <span class="section-number">01 / ABOUT ME</span>
+                <span class="section-line"></span>
+            </div>
+
+            <div class="about-grid">
+
+                <div>
+                    <h2>
+                        Curious mind.
+                        <span class="gradient-text">
+                            Creative vision.
+                        </span>
+                    </h2>
+                </div>
+
+                <div class="about-content">
+
+                    <p>
+                        I'm Rushit, a Computer Science & Design
+                        student interested in building innovative
+                        solutions using modern technology.
+                    </p>
+
+                    <p>
+                        From artificial intelligence to interactive
+                        digital experiences, I enjoy learning,
+                        experimenting and turning ideas into
+                        working projects.
+                    </p>
+
+                    <div class="about-tag">
+                        ALWAYS LEARNING. ALWAYS BUILDING.
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SKILLS -->
+        <section class="section skills-section" id="skills">
+
+            <div class="section-heading">
+                <span class="section-number">02 / MY TOOLKIT</span>
+                <span class="section-line"></span>
+            </div>
+
+            <h2>
+                Technologies I <span class="gradient-text">Explore.</span>
+            </h2>
+
+            <p class="section-description">
+                My growing collection of technologies and creative tools.
+            </p>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <span>01</span>
+                    <h3>HTML & CSS</h3>
+                    <p>Web structure and visual design</p>
+                </div>
+
+                <div class="skill-card">
+                    <span>02</span>
+                    <h3>JavaScript</h3>
+                    <p>Interactive web experiences</p>
+                </div>
+
+                <div class="skill-card">
+                    <span>03</span>
+                    <h3>Java</h3>
+                    <p>Programming and application development</p>
+                </div>
+
+                <div class="skill-card">
+                    <span>04</span>
+                    <h3>Python</h3>
+                    <p>Automation and AI experimentation</p>
+                </div>
+
+                <div class="skill-card">
+                    <span>05</span>
+                    <h3>Artificial Intelligence</h3>
+                    <p>Exploring intelligent applications</p>
+                </div>
+
+                <div class="skill-card">
+                    <span>06</span>
+                    <h3>Computer Vision</h3>
+                    <p>Exploring visual intelligence</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="section projects-section" id="projects">
+
+            <div class="section-heading">
+                <span class="section-number">03 / SELECTED PROJECTS</span>
+                <span class="section-line"></span>
+            </div>
+
+            <div class="projects-heading">
+
+                <h2>
+                    Things I've <span class="gradient-text">Built.</span>
+                </h2>
+
+                <span class="project-count">03 PROJECTS</span>
+
+            </div>
+
+            <div class="project-grid">
+
+                <article class="project-card" data-project="aura">
+
+                    <div class="project-top">
+                        <span>01 / AI EXPERIENCE</span>
+                        <span class="project-arrow">↗</span>
+                    </div>
+
+                    <div class="project-art aura-art">
+                        <div class="aura-circle"></div>
+                        <span>AURA</span>
+                    </div>
+
+                    <div class="project-info">
+
+                        <h3>PROJECT AURA</h3>
+
+                        <p>
+                            An intelligent desktop and web experience
+                            powered by artificial intelligence.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>AI</span>
+                            <span>Web</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <article class="project-card" data-project="nuron">
+
+                    <div class="project-top">
+                        <span>02 / VOICE TECHNOLOGY</span>
+                        <span class="project-arrow">↗</span>
+                    </div>
+
+                    <div class="project-art nuron-art">
+
+                        <div class="sound-wave">
+                            <i></i><i></i><i></i><i></i>
+                            <i></i><i></i><i></i><i></i>
+                            <i></i><i></i><i></i>
+                        </div>
+
+                        <span>NURON AI</span>
+
+                    </div>
+
+                    <div class="project-info">
+
+                        <h3>NURON AI</h3>
+
+                        <p>
+                            A personal AI voice assistant concept
+                            designed for intelligent interaction.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>Voice AI</span>
+                            <span>Automation</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <article class="project-card" data-project="air-canvas">
+
+                    <div class="project-top">
+                        <span>03 / COMPUTER VISION</span>
+                        <span class="project-arrow">↗</span>
+                    </div>
+
+                    <div class="project-art canvas-art">
+                        <div class="canvas-symbol">✧</div>
+                        <span>AIR CANVAS</span>
+                    </div>
+
+                    <div class="project-info">
+
+                        <h3>AIR CANVAS</h3>
+
+                        <p>
+                            An experimental gesture-based digital
+                            drawing experience using computer vision.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>OpenCV</span>
+                            <span>AI</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- CONTACT -->
+        <section class="section contact-section" id="contact">
+
+            <div class="section-heading">
+                <span class="section-number">04 / GET IN TOUCH</span>
+                <span class="section-line"></span>
+            </div>
+
+            <div class="contact-content">
+
+                <p>HAVE AN IDEA?</p>
+
+                <h2>
+                    Let's build something
+                    <span class="gradient-text">extraordinary.</span>
+                </h2>
+
+                <a href="mailto:your-email@example.com"
+                    class="primary-btn">
+                    Get In Touch ↗
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <a href="#home" class="logo brand-logo" aria-label="QUBITRA home">
+            <span class="brand-logo__mark" aria-hidden="true">
+                <svg viewBox="0 0 100 100" role="img">
+                    <circle class="brand-core-halo" cx="47" cy="46" r="34"/>
+                    <circle class="brand-q-ring" cx="47" cy="45" r="27"
+                        fill="none" stroke="url(#qubitraChrome)" stroke-width="8"
+                        stroke-linecap="round"/>
+                    <path d="M64 64 L83 83" fill="none"
+                        stroke="url(#qubitraChrome)" stroke-width="9"
+                        stroke-linecap="round"/>
+                    <ellipse class="brand-orbit" cx="47" cy="45" rx="43" ry="16"
+                        fill="none" stroke="#55d9ff" stroke-width="1.7"
+                        opacity=".85" transform="rotate(-28 47 45)"/>
+                    <circle class="brand-orbit-dot" cx="83" cy="24" r="4"
+                        fill="#c4f6ff"/>
+                    <circle cx="47" cy="45" r="5" fill="#d9faff"/>
+                </svg>
+            </span>
+
+            <span class="brand-logo__word">
+                <strong>QUBITRA</strong>
+                <small>BEYOND IMAGINATION</small>
+            </span>
+        </a>
+
+        <p>DESIGNED & DEVELOPED BY RUSHIT</p>
+
+        <span>© 2026 ALL RIGHTS RESERVED.</span>
+
+    </footer>
+
+    <!-- THREE.JS LIBRARY -->
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+    <!-- EXISTING INTERACTION SYSTEM -->
+    <script defer src="script.js"></script>
+
+    <!-- PHASE 4 STEP 03 -->
+    <script defer src="project-showcase.js"></script>
+
+    <!-- EXISTING 3D SYSTEM -->
+    <script defer src="three-scene.js"></script>
+
+    <!-- PHASE 4 STEP 04: FINAL POLISH JS -->
+    <script defer src="final-polish.js"></script>
+
+</body>
+
+</html>
