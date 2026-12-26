@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rushitrathodderin123-ui.github.io/QUBITRA/sitemap.xml
